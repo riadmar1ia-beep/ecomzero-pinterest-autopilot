@@ -25,7 +25,10 @@ from pipeline.buffer_client import BufferApiError, BufferGraphQLClient
 from pipeline.metrics_sync import evaluate_topic_optimization
 from pipeline.orchestrator import compute_next_slot_madrid_utc, run_daily_replenish
 
-CATALOG = json.load(open(os.path.join(ROOT, "catalog", "guides_catalog.json"), encoding="utf-8"))
+_FULL_CATALOG = json.load(open(os.path.join(ROOT, "catalog", "guides_catalog.json"), encoding="utf-8"))
+# Isolate deterministic 3-candidate baseline so auto-renewed catalog entries never break unit tests
+CATALOG = copy.deepcopy(_FULL_CATALOG)
+CATALOG["candidates"] = [c for c in _FULL_CATALOG["candidates"] if c["id"].startswith("demo-0")][:3]
 NOW = datetime.datetime(2026, 12, 2, 17, 0, 0, tzinfo=datetime.timezone.utc)
 
 
