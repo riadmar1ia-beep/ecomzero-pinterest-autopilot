@@ -1,5 +1,5 @@
 {
-  "last_scheduled_day": "2026-12-10",
+  "last_scheduled_day": "2026-12-11",
   "history": [
     {
       "id": "demo-07-esim-vs-roaming-es",
@@ -26,6 +26,15 @@
       "destination_url": "https://ecom-zero.pages.dev/es/viajes/retraso-vuelo-indemnizacion-ue261/?utm_source=pinterest&utm_medium=social&utm_campaign=auto_flight_eu261_es_v1#s-prefieres-no-hacerlo-tu",
       "image_url": "https://raw.githubusercontent.com/riadmar1ia-beep/ecomzero-pinterest-autopilot/main/out/pins/demo-08-retraso-vuelo-ue261-es.png",
       "due_at_utc": "2026-12-11T18:00:00Z",
+      "dry_run": false
+    },
+    {
+      "id": "auto-es-esim-checklist-v2",
+      "buffer_post_id": "6b1bb2d0c1057e0cdfe89952",
+      "pin_title": "Checklist eSIM para España: 3 comprobaciones antes de aterrizar en Barajas",
+      "destination_url": "https://ecom-zero.pages.dev/es/viajes/esim-espana-fuera-de-la-ue-guia/?utm_source=pinterest&utm_medium=social&utm_campaign=auto_esim_spain_checklist_v2",
+      "image_url": "https://raw.githubusercontent.com/riadmar1ia-beep/ecomzero-pinterest-autopilot/main/out/pins/auto-es-esim-checklist-v2.png",
+      "due_at_utc": "2026-12-12T18:00:00Z",
       "dry_run": false
     }
   ]
