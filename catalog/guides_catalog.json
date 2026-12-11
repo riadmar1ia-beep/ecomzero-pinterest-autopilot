@@ -231,6 +231,89 @@
         "license": "Pexels License",
         "attribution_footer": "Foto: Pexels License · Guía con enlaces de afiliado señalados"
       }
+    },
+    {
+      "id": "auto-es-esim-checklist-v2",
+      "locale": "es",
+      "guide_key": "esim-spain",
+      "priority_score": 93,
+      "affiliates_approved": [
+        "AFF-ESIM-SAILY",
+        "AFF-ESIM-YESIM"
+      ],
+      "destination_url": "https://ecom-zero.pages.dev/es/viajes/esim-espana-fuera-de-la-ue-guia/",
+      "anchor": null,
+      "utm_campaign": "auto_esim_spain_checklist_v2",
+      "board_name": "Viajes y organización",
+      "badge": "CHECKLIST eSIM · ESPAÑA",
+      "title_visual": "Antes de comprar una eSIM para España, revisa esto",
+      "bullets": [
+        "1) Comprueba si tu teléfono admite eSIM y está libre de operador",
+        "2) Desactiva datos en itinerancia en tu SIM principal al aterrizar",
+        "3) Compara opciones con calma: Saily, Yesim y SIM prepago local"
+      ],
+      "cta": "Ver lista de control · ecom-zero.pages.dev",
+      "accent_rgb": [
+        72,
+        219,
+        178
+      ],
+      "pin_title": "Checklist eSIM para España: 3 comprobaciones antes de aterrizar en Barajas",
+      "pin_description": "Evita errores y cargos de roaming al viajar a España desde fuera de la UE: comprueba compatibilidad eSIM y móvil libre en 2 minutos, cuándo la normativa UE ya te cubre y qué revisar en Saily y Yesim (enlaces de afiliado señalados). Foto: Tony Webster (CC BY 2.0).",
+      "keywords": [
+        "checklist esim espana",
+        "como activar esim espana",
+        "roaming espana fuera ue"
+      ],
+      "media": {
+        "type": "image",
+        "local_path": "assets/media/sim_insert_ccby.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Insert_SIM_Card_-_Android_LG_Nexus_5X_-_Project_Fi_(42034815022).jpg",
+        "author": "Tony Webster",
+        "license": "CC BY 2.0",
+        "attribution_footer": "Foto: Tony Webster (CC BY 2.0, Wikimedia) · Enlaces de afiliado señalados"
+      }
+    },
+    {
+      "id": "auto-es-luggage-retiro-v2",
+      "locale": "es",
+      "guide_key": "underseat",
+      "priority_score": 89,
+      "affiliates_approved": [
+        "AFF-STORAGE-RADICAL"
+      ],
+      "destination_url": "https://ecom-zero.pages.dev/es/viajes/medidas-bolso-bajo-asiento/",
+      "anchor": "s-dejar-la-maleta-antes-de-un-vuelo-por-la-tarde",
+      "utm_campaign": "auto_luggage_storage_v2",
+      "board_name": "Viajes y organización",
+      "badge": "VIAJAR SIN MALETAS · MADRID",
+      "title_visual": "Check-out a las 11 h y vuelo por la noche: ¿qué hacer?",
+      "bullets": [
+        "Pregunta primero en recepción si guardan tu equipaje sin coste",
+        "Si necesitas consigna en el centro, revisa horarios y cobertura",
+        "Calcula la vuelta al aeropuerto con margen antes de elegir zona"
+      ],
+      "cta": "Ver opciones de consigna · ecom-zero.pages.dev",
+      "accent_rgb": [
+        90,
+        210,
+        255
+      ],
+      "pin_title": "Último día en Madrid con maleta: consignas cerca del centro antes del vuelo",
+      "pin_description": "¿Tienes horas libres entre el check-out y tu vuelo desde Madrid-Barajas? Guía práctica para guardar tu equipaje (opciones gratuitas en hotel y consignas en comercios asociados como Radical Storage, enlace de afiliado señalado).",
+      "keywords": [
+        "guardar maleta madrid ultimo dia",
+        "consignas centro madrid",
+        "que hacer en madrid con maleta"
+      ],
+      "media": {
+        "type": "image",
+        "local_path": "assets/media/retiro_pexels.jpg",
+        "source_url": "https://www.pexels.com/video/cloud-over-pond-in-retiro-park-10808458/",
+        "author": "Lazar Krstić",
+        "license": "Pexels License",
+        "attribution_footer": "Foto: Pexels License · Guía con enlace de afiliado señalado (Radical Storage)"
+      }
     }
   ]
 }
