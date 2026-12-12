@@ -1,5 +1,5 @@
 {
-  "last_scheduled_day": "2026-12-11",
+  "last_scheduled_day": "2026-12-12",
   "history": [
     {
       "id": "demo-07-esim-vs-roaming-es",
@@ -35,6 +35,15 @@
       "destination_url": "https://ecom-zero.pages.dev/es/viajes/esim-espana-fuera-de-la-ue-guia/?utm_source=pinterest&utm_medium=social&utm_campaign=auto_esim_spain_checklist_v2",
       "image_url": "https://raw.githubusercontent.com/riadmar1ia-beep/ecomzero-pinterest-autopilot/main/out/pins/auto-es-esim-checklist-v2.png",
       "due_at_utc": "2026-12-12T18:00:00Z",
+      "dry_run": false
+    },
+    {
+      "id": "auto-es-madrid-freetour-bus-v2",
+      "buffer_post_id": "6b1d07d0bc9ba00e32564d63",
+      "pin_title": "De Madrid-Barajas al centro + Free Tour Monumental: guía práctica a pie",
+      "destination_url": "https://ecom-zero.pages.dev/es/viajes/que-ver-en-madrid-free-tour/?utm_source=pinterest&utm_medium=social&utm_campaign=auto_madrid_freetour_bus_v2",
+      "image_url": "https://raw.githubusercontent.com/riadmar1ia-beep/ecomzero-pinterest-autopilot/main/out/pins/auto-es-madrid-freetour-bus-v2.png",
+      "due_at_utc": "2026-12-13T18:00:00Z",
       "dry_run": false
     }
   ]
