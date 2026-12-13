@@ -314,6 +314,49 @@
         "license": "Pexels License",
         "attribution_footer": "Foto: Pexels License · Guía con enlace de afiliado señalado (Radical Storage)"
       }
+    },
+    {
+      "id": "auto-es-barajas-delay-v2",
+      "locale": "es",
+      "guide_key": "madrid-delay",
+      "priority_score": 90,
+      "affiliates_approved": [
+        "AFF-FLIGHT-AIRHELP",
+        "AFF-FLIGHT-COMPENSAIR",
+        "AFF-STORAGE-RADICAL"
+      ],
+      "destination_url": "https://ecom-zero.pages.dev/es/viajes/conexion-perdida-madrid-barajas-derechos-ue261/",
+      "anchor": null,
+      "utm_campaign": "auto_madrid_delay_steps_v2",
+      "board_name": "Viajes y organización",
+      "badge": "MADRID-BARAJAS · CE 261/2004",
+      "title_visual": "Qué guardar si tu vuelo se retrasa en Madrid-Barajas",
+      "bullets": [
+        "Tarjeta de embarque, reserva única y recibos de comida/hotel",
+        "Reclamar tú mismo a la aerolínea o ante AESA cuesta 0 €",
+        "Si prefieres delegar: compara tarifas oficiales AirHelp y Compensair"
+      ],
+      "cta": "Ver pasos y límites · ecom-zero.pages.dev",
+      "accent_rgb": [
+        255,
+        118,
+        102
+      ],
+      "pin_title": "Retraso o conexión perdida en Barajas: documentos clave y reclamación gratis",
+      "pin_description": "Qué pruebas conservar en el aeropuerto de Madrid-Barajas, cuáles son los límites del Reglamento CE 261/2004 (reserva única, regla de aerolínea UE/EEE) y cómo reclamar gratis ante la aerolínea o AESA antes de valorar intermediarios (enlaces de afiliado AirHelp y Compensair señalados). Foto: Daniel from Glasgow (CC BY 2.0).",
+      "keywords": [
+        "reclamar retraso vuelo barajas",
+        "documentos indemnizacion vuelo",
+        "aesa reclamacion vuelo"
+      ],
+      "media": {
+        "type": "image",
+        "local_path": "assets/media/barajas_t4_ccby.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Adolfo_Su%C3%A1rez_Madrid%E2%80%93Barajas_Airport_(6)_(16844097831).jpg",
+        "author": "Daniel from Glasgow, United Kingdom",
+        "license": "CC BY 2.0",
+        "attribution_footer": "Foto: Daniel from Glasgow (CC BY 2.0, Wikimedia) · Enlaces de afiliado señalados"
+      }
     }
   ]
 }
