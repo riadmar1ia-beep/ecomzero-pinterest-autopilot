@@ -1,5 +1,5 @@
 {
-  "last_scheduled_day": "2026-12-12",
+  "last_scheduled_day": "2026-12-13",
   "history": [
     {
       "id": "demo-07-esim-vs-roaming-es",
@@ -44,6 +44,15 @@
       "destination_url": "https://ecom-zero.pages.dev/es/viajes/que-ver-en-madrid-free-tour/?utm_source=pinterest&utm_medium=social&utm_campaign=auto_madrid_freetour_bus_v2",
       "image_url": "https://raw.githubusercontent.com/riadmar1ia-beep/ecomzero-pinterest-autopilot/main/out/pins/auto-es-madrid-freetour-bus-v2.png",
       "due_at_utc": "2026-12-13T18:00:00Z",
+      "dry_run": false
+    },
+    {
+      "id": "demo-09-madrid-cibeles-retiro-es",
+      "buffer_post_id": "6b1e3f852efac0defcfedd9b",
+      "pin_title": "Ruta a pie de Sol a Cibeles y el Retiro: lo esencial de Madrid en 2 h 30",
+      "destination_url": "https://ecom-zero.pages.dev/es/viajes/primer-dia-en-madrid-itinerario-a-pie/?utm_source=pinterest&utm_medium=social&utm_campaign=auto_madrid_cibeles_es_v1#s-dos-recorridos-a-pie-desde-la-puerta-del-sol",
+      "image_url": "https://raw.githubusercontent.com/riadmar1ia-beep/ecomzero-pinterest-autopilot/main/out/pins/demo-09-madrid-cibeles-retiro-es.png",
+      "due_at_utc": "2026-12-14T18:00:00Z",
       "dry_run": false
     }
   ]
