@@ -1,5 +1,5 @@
 {
-  "last_scheduled_day": "2026-12-13",
+  "last_scheduled_day": "2026-12-14",
   "history": [
     {
       "id": "demo-07-esim-vs-roaming-es",
@@ -53,6 +53,15 @@
       "destination_url": "https://ecom-zero.pages.dev/es/viajes/primer-dia-en-madrid-itinerario-a-pie/?utm_source=pinterest&utm_medium=social&utm_campaign=auto_madrid_cibeles_es_v1#s-dos-recorridos-a-pie-desde-la-puerta-del-sol",
       "image_url": "https://raw.githubusercontent.com/riadmar1ia-beep/ecomzero-pinterest-autopilot/main/out/pins/demo-09-madrid-cibeles-retiro-es.png",
       "due_at_utc": "2026-12-14T18:00:00Z",
+      "dry_run": false
+    },
+    {
+      "id": "auto-es-barajas-delay-v2",
+      "buffer_post_id": "6b1f9363bee0e9daae294cb8",
+      "pin_title": "Retraso o conexión perdida en Barajas: documentos clave y reclamación gratis",
+      "destination_url": "https://ecom-zero.pages.dev/es/viajes/conexion-perdida-madrid-barajas-derechos-ue261/?utm_source=pinterest&utm_medium=social&utm_campaign=auto_madrid_delay_steps_v2",
+      "image_url": "https://raw.githubusercontent.com/riadmar1ia-beep/ecomzero-pinterest-autopilot/main/out/pins/auto-es-barajas-delay-v2.png",
+      "due_at_utc": "2026-12-15T18:00:00Z",
       "dry_run": false
     }
   ]
