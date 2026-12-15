@@ -1,5 +1,5 @@
 {
-  "last_scheduled_day": "2026-12-14",
+  "last_scheduled_day": "2026-12-15",
   "history": [
     {
       "id": "demo-07-esim-vs-roaming-es",
@@ -62,6 +62,15 @@
       "destination_url": "https://ecom-zero.pages.dev/es/viajes/conexion-perdida-madrid-barajas-derechos-ue261/?utm_source=pinterest&utm_medium=social&utm_campaign=auto_madrid_delay_steps_v2",
       "image_url": "https://raw.githubusercontent.com/riadmar1ia-beep/ecomzero-pinterest-autopilot/main/out/pins/auto-es-barajas-delay-v2.png",
       "due_at_utc": "2026-12-15T18:00:00Z",
+      "dry_run": false
+    },
+    {
+      "id": "auto-es-luggage-retiro-v2",
+      "buffer_post_id": "6b213cb46a77e6ef65430ccb",
+      "pin_title": "Último día en Madrid con maleta: consignas cerca del centro antes del vuelo",
+      "destination_url": "https://ecom-zero.pages.dev/es/viajes/medidas-bolso-bajo-asiento/?utm_source=pinterest&utm_medium=social&utm_campaign=auto_luggage_storage_v2#s-dejar-la-maleta-antes-de-un-vuelo-por-la-tarde",
+      "image_url": "https://raw.githubusercontent.com/riadmar1ia-beep/ecomzero-pinterest-autopilot/main/out/pins/auto-es-luggage-retiro-v2.png",
+      "due_at_utc": "2026-12-16T18:00:00Z",
       "dry_run": false
     }
   ]
